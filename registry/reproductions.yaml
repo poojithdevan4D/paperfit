@@ -1,0 +1,17 @@
+# Reproduction registry — what actually happened when people tried.
+# Add yours with `paperfit repro <paper> --record`, or by hand.
+# Negative results are the most valuable entries here.
+
+reproductions:
+  - paper: "EXAMPLE — delete this and add your own"
+    outcome: partial
+    reported: "the number the paper claims"
+    got: "the number you measured"
+    hardware: "what you ran it on"
+    note: >
+      The honest detail is the useful part. Example: "matched their quantized
+      number closely, but our baseline was several percent off theirs — so the
+      discrepancy is in the baseline, not the method. Quote absolute numbers
+      rather than ratios when comparing across papers."
+    by: "your name, if you want credit"
+    date: "YYYY-MM-DD"

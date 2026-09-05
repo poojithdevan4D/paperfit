@@ -1,0 +1,9 @@
+Abstract TernaryLLM: Ternarized Large Language Model. Ternary quantization reduces
+weights to three values, dramatically reducing memory. However, it is still challenging
+to quantize both weights and activations into low-bit, and prior work using 4-bit
+activation quantization suffers from severe accuracy loss. We instead propose two
+effective methods: Dual Learnable Ternarization (DLT), which enables both scales and
+shifts to be learnable, and Outlier-Friendly Feature Knowledge Distillation (OFF). Our
+approach is W1.58A16, weight-only. For LLaMA-3, our approach (W1.58A16) outperforms the
+previous state-of-the-art method (W2A16) by 5.8 in terms of perplexity on C4. We
+calibrate using a small sample set and do not require large-scale retraining.

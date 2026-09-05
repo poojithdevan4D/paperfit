@@ -1,0 +1,11 @@
+Abstract Hardware-Efficient 1.25-Bit Ternary Quantization via Fine-grained
+Sparsification. While ternary quantization offers a compelling solution by reducing
+weights to {-1, 0, +1}, current implementations suffer from a fundamental misalignment
+with commodity hardware. Sherry introduces a 3:4 fine-grained sparsity that achieves a
+regularized 1.25-bit width by packing blocks of four weights into five bits, restoring
+power-of-two alignment. Experimental Setup We utilize LLaMA-3.2-1B and LLaMA-3.2-3B as
+our base architectures. For quantization-aware training, we utilize 10B tokens sampled
+from the UltraFineWeb dataset. During the backward pass, since the quantizer is
+non-differentiable, we employ the Straight-Through Estimator to approximate gradients.
+While this is a one-time cost that does not affect edge deployment, it is a factor to
+consider for researchers with restricted training budgets.

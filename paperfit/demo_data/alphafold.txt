@@ -1,0 +1,8 @@
+Abstract Highly accurate protein structure prediction with AlphaFold. We present the
+first computational method that can regularly predict protein structures with atomic
+accuracy even in cases in which no similar structure is known. We validated an entirely
+redesigned version of our neural network-based model in the challenging 14th Critical
+Assessment of protein Structure Prediction. Training We train the model on Tensor
+Processing Unit (TPU) v3 with a batch size of 1 per TPU core, hence the model uses 128
+TPU v3 cores. The model is trained for approximately 7 days. The initial training stage
+takes the majority of this time. We use a learning rate schedule with warm-up.
